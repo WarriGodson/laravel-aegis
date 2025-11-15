@@ -1,6 +1,6 @@
-# Contributing to Laravel Security Shield
+# Contributing to Laravel Aegis
 
-Thank you for considering contributing to Laravel Security Shield! This document outlines the contribution process.
+Thank you for considering contributing to Laravel Aegis! This document outlines the contribution process.
 
 ## Code of Conduct
 
@@ -23,7 +23,7 @@ Be respectful, professional, and constructive in all interactions.
 
 **DO NOT** open a public issue for security vulnerabilities.
 
-Email: **security@warrigodson.com**
+Twitter: **https://x.com/warrigodson0**
 
 ### Suggesting Features
 
