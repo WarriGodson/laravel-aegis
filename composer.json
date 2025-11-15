@@ -1,0 +1,46 @@
+{
+    "name": "warrigodson/laravel-aegis",
+    "description": "Enterprise-grade security shield for Laravel applications. Drop-in protection for XSS, security headers, client fingerprinting, rate limiting, and advanced token management.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "security", "aegis", "xss", "csrf", "firewall", "ip-reputation", "abuse-prevention", "middleware", "headers", "fingerprinting", "rate-limiting"],
+    "homepage": "https://github.com/WarriGodson/laravel-aegis",
+    "authors": [
+        {
+            "name": "Warren Godson",
+            "email": "contact@warrigodson.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Aegis\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Aegis\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Aegis\\AegisServiceProvider"
+            ],
+            "aliases": {
+                "Aegis": "Aegis\\Facades\\Aegis"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
+
